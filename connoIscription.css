@@ -1,0 +1,37 @@
+body{
+    background-color: rgb(19, 19, 109);
+}
+.login-box{
+    align-items: center;
+    margin: 20px;
+    text-align: center;
+    background-color: white;
+    padding: 13px;
+    border-radius: 7px;
+}
+input{
+    padding: 5px;
+    margin: 5px;
+}
+button{
+    padding: 7px;
+    background-color: rgb(86, 86, 255);
+    color: white;
+    border: none;
+}
+button:hover{
+    cursor: pointer;
+}
+#Retoure{
+    border: none;
+    background-color: white;
+    text-align: left;
+    color: black;
+}
+a{
+    text-decoration-line:underline;
+    border: none;
+    background-color: white;
+    color: black;
+    font-size: 17px;
+}

@@ -1,0 +1,366 @@
+
+body{
+    background-color: #eef0f5;
+    width: 100%;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* HEADER */
+header{
+    position:sticky;
+    top: 0;
+    background-color: #0340bd;
+    display: flex;
+    margin: auto;
+    align-items: center;
+    padding: 10px;
+}
+
+
+.logo{
+    color: white;
+    margin: 1%;
+    text-transform: capitalize;
+    font-size: large;
+    font-weight: bold;
+}
+
+#nav{
+    display: flex;
+    margin-left: auto; 
+}
+
+a{
+    color: white;
+    margin: 12px;
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+/* FORMULAIRE */
+#n1{
+    display: flex;
+}
+
+input{
+    padding: 6.5px;
+    border-width: 1px;
+    border-radius: 10px;
+    outline: none;
+}
+
+input:focus{
+    border: 2px solid #0340bd;
+}
+
+h4{
+    margin: auto;
+    padding: 2%;
+}
+
+#n0{
+     background: white;
+     padding: 1px;
+     border-width: 1PX;
+     border-radius: 15px;
+     box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+#nn0{
+     padding: 13px;
+     border-width: 12PX;
+     border-radius: 15px;
+     box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+#n2,#n3{
+     margin: 5px;
+}
+#n4{
+    display: flex;
+}
+
+.contenu1{
+    display: flex;
+    margin: 2%;
+}
+
+/* BLOCS STATISTIQUES */
+#TotalObjet{
+     margin: 2%;
+     background: url('images/monImage1.png') center center no-repeat;
+     padding: 55px;
+     height: 130px;
+     border-width: 12PX;
+     border-radius: 15px;
+     background-color: #eef0f5;
+     background-size: cover; 
+     box-shadow: 0 5px 15px rgba(0,0,0,0.05);     
+}
+
+#BenefTotal{
+     margin: 2%;
+     background: url('images/monImage2.png') center center no-repeat;
+     padding: 55px;
+     height: 130px;
+     border-width: 12PX;
+     border-radius: 15px;
+     background-color: #eef0f5;  
+     background-size: cover;
+     box-shadow: 0 5px 15px rgba(0,0,0,0.05);             
+}
+
+#QteTotal{
+     margin: 2%;
+     background: url('images/monImage3.png') center center no-repeat;
+     padding: 55px;
+     height: 130px;
+     border-width: 12PX;
+     border-radius: 15px;
+     background-color: #eef0f5; 
+     background-size: cover;    
+     box-shadow: 0 5px 15px rgba(0,0,0,0.05); 
+}
+
+#n00{
+     margin: 2%;
+     padding: 18px;
+     border-width: 12PX;
+     border-radius: 15px;
+}
+
+#recherche{
+    margin: 1%;
+    width: 468px;
+    padding: 10px;
+    border-radius: 10px; 
+    border-width: 12PX;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* TABLEAU */
+#Produit{
+     margin: 2%;
+     background: white;
+     padding: 18px;
+     border-width: 12PX;
+     border-radius: 15px;
+     box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+table{
+     width: 100%;
+     border-collapse: collapse;
+     border-width: 12PX;
+     border-radius: 15px;
+     overflow: hidden;
+     box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+th{
+     background: #eef0f5;
+     padding: 6px;
+     width: 10%;
+}
+
+td{
+    padding: 6px;
+    width: 10%;
+    border: 2px solid  rgba(0,0,0,0.05);;
+    box-shadow: 0 2px 1px rgba(0,0,0,0.05);
+}
+
+/* BOUTONS */
+button{
+    cursor: pointer;
+    border: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.05);
+}
+
+/* Boutons spécifiques (sans supprimer tes IDs) */
+#BoutonModifier{
+    padding: 10px;
+    border-radius: 10px;
+    width: 100px;
+    background-color:#0340bd;
+}
+
+#BoutonSupprimer{
+    background-color: red;
+}
+
+#BoutonVendu{
+    background-color: yellow;
+    color: black;
+}
+
+#BoutonSupprimer,#BoutonVendu{
+     padding: 10px;
+     border-radius: 10px;
+     width: 100px;
+}
+
+/* TITRES */
+#h2{
+   height: 0px;
+   text-align:center;
+}
+
+#NTP,#QTP,#BTP{
+    text-align: center;
+    margin: 3%;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* AUTRES */
+#RPDT{
+    margin: 2%;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: white;     
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05); 
+}
+
+#blanc{
+    color: white;
+}
+
+footer{
+    text-align: center;
+    background-color: #f4f5f9;
+    padding: 10px;
+}
+
+#nombreDeProduits{
+    text-align: center;
+}
+
+#image{
+    text-align: center;
+}
+
+#Email,#Nom,#MDP,#Tel{
+    margin: 2%;
+}
+
+#BoutonAjouter{
+    margin: 1%;
+    width: 468px;
+    padding: 10px;
+    background-color: #1568f5;
+    border-radius: 10px;
+}
+
+/* RESPONSIVE 🔥 */
+
+@media(max-width:768px){
+  .grid { grid-template-columns:1fr; }
+  .stats { grid-template-columns:1fr; }
+}
+
+
+@media(max-width:768px){
+
+  .contenu1{
+      flex-direction: column;
+  }
+
+  #n4{
+      flex-direction: column;
+  }
+  
+  #recherche{
+      width: 60%;
+  }
+  #BoutonAjouter{
+    margin: 1%;
+    width: 60%;
+    background-color: #1568f5;
+    border-radius: 10px;
+}
+
+
+  #BoutonAjouter{
+      width: 60%;
+  }
+
+  table{
+    font-size: 12px;
+  }
+}
+#BoutonVendre{
+    width: 100px;
+    padding: 10px;
+    border-radius: 10px; 
+    background-color: yellow;
+    color: black;
+}
+
+#TableauDeBord{
+    text-align: center;
+}
+@media(max-width:768px){
+    header {
+        align-items: flex-start;
+    }
+
+    #nav {
+        width: 100%;
+    }
+
+    #nav a {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+
+@media(max-width:768px){
+
+    #n1 {
+        flex-direction: column;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .contenu1 {
+    
+        flex-direction: column;
+        margin: 10px;
+    }
+}
+
+@media(max-width:768px){
+
+    #n4 {
+        flex-direction: column;
+    }
+}
+@media(max-width:768px){
+    table {
+        width: 100%;
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+#summary{
+    color: #eef0f5;
+}
+#TableauDeBord{
+    color: black;
+}

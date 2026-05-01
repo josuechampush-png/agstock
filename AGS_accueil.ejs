@@ -1,0 +1,176 @@
+<!-- AGS_accueil.ejs -->
+<!DOCTYPE html>
+<html lang="fr">
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGS.com</title>
+    <link rel="stylesheet" href="AGS_style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Gestion de stock</div>
+        <nav id="nav">
+            <a href="/accueil">Accueil</a>
+            <a href="/">Login</a>
+            <a href="/aide">Aide</a>
+            <a href="/a_propos">À propos</a>
+        </nav>
+    </header>
+
+    <section class="contenu1">
+
+        <!-- FORMULAIRE -->
+        <form action="n0" id="n0">
+            <details id="nn0" onclick="JenaiRienAfaire()">
+                <summary id="toggleBtn">
+                    OPEN ➕
+                    <p id="blanc"></p>
+                </summary>
+
+                <h2>Ajouter un produit</h2>
+
+                <div id="n1">
+                    <div id="n2">
+                        <h4>Nom du produit</h4>
+                        <input type="text" placeholder="Ex : Ordinateur portable" id="nomDuProduit" required>
+
+                        <h4>Prix de vente (FCFA)</h4>
+                        <input type="number" placeholder="0" id="PrixDeVente" min="0" required>
+                    </div>
+
+                    <div id="n3">
+                        <h4>Prix d'achat (FCFA)</h4>
+                        <input type="number" placeholder="0" id="PrixDachat" min="0" required>
+
+                        <h4>Quantité</h4>
+                        <input type="number" placeholder="0" id="Quantite" min="1" required>
+                    </div>
+                </div>
+
+                <br><br>
+                <button id="BoutonAjouter" type="button" onclick="AjouterProduit()">+ Ajouter le produit</button>
+                <div>
+                    <input id="recherche" type="search" oninput="rechercherProduit()"
+                        placeholder="Rechercher par nom du produit...">
+                </div>
+
+            </details>
+        </form>
+
+        <!-- STATISTIQUES -->
+        <form action="Affichage" id="n00">
+            <details id="details">
+                <summary id="summary">
+                    <h1 id="TableauDeBord">Tableau de bord</h1>
+                </summary>
+                <div id="n4">
+
+                    <div id="TotalObjet">
+                        <h2 id="h2">Nombre total de produits : <%= r.length %>
+                        </h2><br><br><br>
+                    </div>
+
+                    <div id="BenefTotal">
+                        <h2 id="h3">
+                            Bénéfice total : 
+                            <% 
+                            let beneficeTotal = 0;
+                            if(r.length > 0 ){
+                                for(let b=0; b < r.length; b++){
+                                    beneficeTotal += r[b].benefice
+                                }
+                            }
+                            %>
+                            <%= beneficeTotal %>
+                        </h2><br><br><br>
+                    </div>
+
+                    <div id="QteTotal">
+                        <h2 id="h4">
+                            Quantité total en stock : 
+                            <% 
+                            let quantiteTotale = 0;
+                            if(r.length > 0 ){
+                                for(let q=0; q < r.length; q++){
+                                    quantiteTotale += r[q].quantite;
+                                }
+                            }
+                            %>
+                            <%= quantiteTotale %>
+                        </h2><br><br><br>
+                    </div>
+
+                </div>
+            </details>
+        </form>
+
+    </section>
+
+
+    <!-- TABLEAU PRODUITS -->
+    <div id="Produit">
+        <h1 id="nombreDeProduits">Liste des produits (<%= r.length %>)</h1>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nom du produit</th>
+                    <th>Prix d'achat</th>
+                    <th>Prix de vente</th>
+                    <th>Quantité</th>
+                    <th>Bénéfice</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="monTableau">
+                <!-- Les produits seront ajoutés ici dynamiquement -->
+                <% for (let i=0; i<r.length; i++){ %>
+                    <tr>
+                        <td>
+                            <%= r[i].nom %>
+                        </td>
+                        <td>
+                            <%= r[i].prix_a %>
+                        </td>
+                        <td>
+                            <%= r[i].prix_v %>
+                        </td>
+                        <td>
+                            <%= r[i].quantite %>
+                        </td>
+                        <td>
+                            <%= r[i].benefice %>
+                        </td>
+                        <td>
+                            <button id="BoutonModifier" onclick="modifierProduit(this, '<%= r[i].produitID %>')">✏️</button>
+                            <button id="BoutonVendre" onclick="produitVendu(this, '<%= r[i].produitID %>')">🛒</button>
+                            <button id="BoutonSupprimer" onclick="supprimerLigne(this, '<%= r[i].produitID %>')">🗑️</button>
+                        </td>
+                    </tr>
+                    <%}%>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        ©️ 2026 Gestion de stock - Tous droits réservés.
+    </footer>
+
+    <div id="footer">
+        <p id="autocken"></p>
+    </div>
+
+    <!-- SCRIPT -->
+    <script src="AGS_script.js"></script>
+
+</body>
+
+</html>
