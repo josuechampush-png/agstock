@@ -1,0 +1,111 @@
+body{
+    background-color: #eef0f5;
+    width: 100%;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+header{
+    position:sticky;
+    top: 0;
+    background-color: #0340bd;
+    display: flex;
+    margin: auto;
+    padding: 10px;
+}
+
+.logo{
+    color: white;
+    margin: 1%;
+    text-transform: capitalize;
+    font-size: large;
+    font-weight: bold;
+}
+
+#nav{
+    display: flex;
+    margin-left: auto; 
+}
+
+a{
+    color: white;
+    margin: 12px;
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+#right{
+    margin-right: auto;
+}
+
+table{
+    box-shadow: 0px 8px 16px gray;
+    border-collapse: collapse;
+    border-radius: 23px;
+    height: 430px;
+    background-color: #fdfdfd;
+    padding: 23px;
+}
+.apropos{
+    display: flex;
+    padding: 23px;
+}
+th{
+    padding: 13px;
+    border: 2px solid #f0f2f7;
+}
+#sauf{
+    padding: 2%;
+    border: none;
+}
+.aproposA1{
+    display: flex;
+}
+.aproposA1a, .aproposA1b{
+    box-shadow: 0px 5px 8px gray;
+    border-radius: 23px;
+    border: 2px solid #f0f2f7;
+    background-color: #fdfdfd;
+    padding: 23px;
+    margin: 3%; 
+}
+.aproposB1, #aproposB2B, #aproposB2A{
+    border-radius: 13px;
+    background-color: #fdfdfd;
+    padding: 13px;
+    margin: 2%;
+}
+#aproposB2B, #aproposB2A{
+    width: 89%;
+}
+img{
+    width: 70%;
+    margin: 2%;
+}
+.aproposB2{
+    text-align: left;
+    align-items: center;
+    flex-direction: column;
+}
+.aproposB1a{
+    padding: 13px;
+    border-radius: 13px;
+    margin: 2%;
+    border: 2px solid #dae8fa;
+    background-color: #ecf4fe;
+}
+@media (max-width: 768px) {
+    .aproposA2{
+        flex-direction: column;
+    }
+    .apropos{
+        flex-direction: column;
+    }
+}
+footer{
+    text-align: center;
+}

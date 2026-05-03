@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aide</title>
+    <link rel="stylesheet" href="aide.css">
+</head>
+<body>
+    
+     
+    <header>
+        <a href="/accueil"> <div class="logo">SGS</div></a>
+        <nav id="nav">
+            <a href="/accueil">Accueil</a>
+            <a href="/aide">Aide</a>
+            <a href="/a_propos">À propos</a>
+        </nav>
+    </header>
+
+    <div class="Aide1"><!-- faire un display flex à cette classe -->
+        <div class="Aidegeneral1"><!-- ne rien faire à cette class  -->
+            <h1>Aide</h1>
+            <h3>Bienvenue dans la section Aide. Trouvez des réponses à vos questions fréquentes et des guides utiles pour gérer votre stock.</h3>
+
+            <div class="Aidegeneral1A"><!-- fais le un display flex à cette class-->
+
+                 <div class="Aidegeneral1Ab"><!-- No display flex Ah ah -->
+                    <h3>tableau de bord</h3>
+                    <p id="ouvre1">Le tableau de bord vous donne une vue rapide de votre activité. </p>
+                    <div id="voir"><button onclick="voirPlus1()" id="voirPlus1">Ouvrir le guide</button></div>
+                </div>
+
+                <div class="Aidegeneral1Aa"><!-- NO display flex ah ah -->
+                    <h3>Gestion des produits</h3>
+                    <p id="ouvre2">Le tableau des produits vous permet de gérer tous vos articles.</p>
+                    <div id="voir"><button onclick="voirPlus2()" id="voirPlus2">Ouvrir le guide</button></div>
+                </div>
+            </div>
+
+            <div class="Aidegeneral1B"><!-- le faire un display flex -->
+                 <div class="Aidegeneral1Ba"><!-- NO display flex ah ah -->
+                    <h3>Ajouter un produit</h3>
+                    <p id="ouvre3">L’ajout d’un produit est une étape essentielle pour gérer correctement votre stock</p>
+                   <div id="voir"><button onclick="voirPlus3()" id="voirPlus3">Ouvrir le guide</button></div>
+                </div>
+
+                 <div class="Aidegeneral1Bb"><!-- NO display flex ah ah -->
+                    <h3>Alertes de stock</h3>
+                    <p id="ouvre4">Les alertes vous aident à éviter les ruptures de stock.</p>
+                   <div id="voir"><button  onclick="voirPlus4()" id="voirPlus4">Ouvrir le guide</button></div>
+                </div>
+            </div>
+        </div><!-- Pour la partie ou en a écris aide -->
+
+        <div class="Aidegeneral2">
+            <div class="Aidegeneral2C">
+                <div class="Aidegeneral2C1"><h2>Questions fréquentes (FAQ)</h2></div>
+                <div id="Aidegeneral2C2" class="Aidegeneral2C2"  onclick="CMTmodifier()">Comment modifier les quantités en stock ?<div  id="voirPlus5"></div></div>
+                <div id="Aidegeneral2C3" class="Aidegeneral2C3" onclick="CMTajouter()">Comment ajouter un nouveau produit ?</div>
+                <div id="Aidegeneral2C4" class="Aidegeneral2C4" onclick="CMTcalcBenef()">Comment calculer le bénéfice d'un produit ?</div>
+            </div>
+        </div>
+    </div>
+
+      <!-- FOOTER -->
+    <footer>
+        ©️ 2026 Gestion de stock - Tous droits réservés.
+    </footer>
+    <script src="aide.js"></script>
+</body>
+</html>

@@ -38,12 +38,8 @@ app.post('/', async (req, res)=>{
         tab = [nom, mdp];
         const [r] = await pool.query(request, tab);
 
-        console.log('r.length = '+r.length);
-
         if(r.length > 0){
             req.session.userID = r[0].userID;
-            console.log("Connecté !");
-            console.log("userID connecter dans la session = "+req.session.userID)
             res.json({success: true});
         }else{
             res.json({success: false, message: 'Utilisateur introuvable !'});
@@ -87,10 +83,6 @@ app.post('/inscription', async (req, res)=>{
 
             const [r2] = await pool.query(request2, tab2);
             req.session.userID = r2.insertId;
-
-            console.log("userID inscrit dans la session = "+req.session.userID);
-            console.log("Inscrit !");
-
             res.json({success: true});
         }
 
@@ -131,7 +123,6 @@ app.post('/Produits', async (req, res)=>{
         if(userID !== undefined || userID !== null || userID !== "" || userID !== NAN){
             let r = await pool.query(request, tab);
             res.status(300).redirect('/accueil');
-            console.log('Ajout reussie...');
         }
 
     }catch(err){
@@ -155,7 +146,6 @@ app.put('/modifier/:produitID', async (req, res)=>{
         const tab = [nom, prix_a, prix_v, quantite, benefice, produitID, userID];
 
         let r = await pool.query(request, tab)
-        console.log("Modifications reussie...");
         res.status(300).redirect('/accueil');
 
     }catch(err){
@@ -182,7 +172,6 @@ app.put('/vendu/:produitID', async (req, res)=>{
         const tab = [quantite, benefice, produitID, userID];
 
         const r = pool.query(request, tab);
-        console.log("Vente reussie...");
         res.status(300).redirect('/accueil');
 
     }catch(err){
@@ -196,8 +185,6 @@ app.delete('/supprimer/:produitID', async (req, res)=>{
         produitID = req.params.produitID;
         const userID = req.session.userID;
         let r = await pool.query('DELETE FROM produits WHERE produitID = ? AND userID = ?', [produitID, userID]);
-
-        console.log('Suppression reussie...');
         res.status(300).redirect('/accueil');
 
     }catch(err){
@@ -207,6 +194,16 @@ app.delete('/supprimer/:produitID', async (req, res)=>{
     }
 })
 
+
+app.get('/a_propos', (req, res)=>{
+    res.render('a_propos');
+});
+
+app.get('/aide', (req, res)=>{
+    res.render('aide');
+});
+
+
 app.use((req, res)=>{
     res.status(404).send('<h1>Erreur URL invalide !</h1>')
 })
@@ -214,3 +211,4 @@ app.use((req, res)=>{
 app.listen(3333, '0.0.0.0', ()=>{
     console.log('Serveur disponible sur localhost:3333');
 });
+
